@@ -1,0 +1,3 @@
+# Opsional: mesin prediksi AutoGluon (besar, ~2-4 GB termasuk PyTorch). Python 3.9-3.12.
+# Tanpa ini aplikasi tetap jalan memakai model statistik bawaan.
+autogluon.timeseries
