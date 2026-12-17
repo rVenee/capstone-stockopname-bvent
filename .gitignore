@@ -1,11 +1,7 @@
 .env
+.env*.local
+node_modules/
 .venv/
-venv/
 __pycache__/
 *.pyc
-node_modules/
-.expo/
-AutogluonModels/
-.idea/
 .DS_Store
-*.log
